@@ -9,11 +9,5 @@
         </classes>
     </test>
 
- <!--   <test name="addItemToCart1">
-        <classes>
-            <class name="org.SeleniumFramework.testcases.CreatePurchaseRequisition" />
-        </classes>
-    </test>-->
-
 
 </suite>

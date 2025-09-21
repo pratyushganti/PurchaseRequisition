@@ -5,13 +5,13 @@ import org.testng.annotations.Test;
 
 import java.util.HashMap;
 
-public class AddItemToCart1 extends BaseTest {
+public class CreatePurchaseRequisition extends BaseTest {
     HomePage openNewAccount ;
    // String className = .getClass().getSimpleName();
     @Test(dataProvider = "excelData")
-    public void AddToCartSet1(HashMap<String,String> data){
+    public void createPurchaseRequisition(HashMap<String,String> data){
 
         openNewAccount = new HomePage();
-        openNewAccount.verifyAddToCart(data);
+        openNewAccount.createPR(data);
     }
 }

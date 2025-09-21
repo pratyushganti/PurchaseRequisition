@@ -54,13 +54,13 @@ public class BaseTest {
 
     @AfterMethod
     public static void logout() throws InterruptedException {
-        loginPage.logoutFromApplication(driver);
+        //loginPage.logoutFromApplication(driver);
     }
 
     @AfterClass
     public void tearDown() {
         if (driver != null) {
-            driver.quit();
+           // driver.quit();
         }
     }
 

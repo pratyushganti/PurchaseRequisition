@@ -16,7 +16,6 @@ private static Workbook workbook;
 private static Sheet sheet;
 
 public static void loadExcel(String filePath,String sheetName) throws IOException {
-    filePath = "D:\\SeleniumFramework\\testdata\\TestData.xlsx";
     FileInputStream file = new FileInputStream(filePath);
     workbook = new XSSFWorkbook(file);
     sheet = workbook.getSheet(sheetName);

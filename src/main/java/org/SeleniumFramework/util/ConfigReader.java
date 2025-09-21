@@ -10,7 +10,7 @@ public class ConfigReader {
 
     static {
         try {
-            String path = "D:\\SeleniumFramework\\src\\main\\java\\org\\SeleniumFramework\\config\\config.properties";
+            String path = "D:\\PurchaseRequisition\\src\\main\\java\\org\\SeleniumFramework\\config\\config.properties";
             FileInputStream fis = new FileInputStream(path);
             properties.load(fis);
         } catch (IOException e) {
